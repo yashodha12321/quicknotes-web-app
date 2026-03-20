@@ -1,0 +1,66 @@
+body{
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+body{
+    
+    background-image:url(https://media.istockphoto.com/id/1058304620/photo/project-planning-sticky-notes.jpg?s=612x612&w=0&k=20&c=oMH2up95NXeJm_7QS_q7aRwM2DoKq5To6_3F9arJiqk=);/* background-image:url(https://media.istockphoto.com/id/1058304620/photo/project-planning-sticky-notes.jpg?s=612x612&w=0&k=20&c=oMH2up95NXeJm_7QS_q7aRwM2DoKq5To6_3F9arJiqk= */
+    background-position:center;
+    background-size:cover;
+    height:100vh
+
+}
+body.dark {
+    background-color:lightgray;
+    color: rgb(255, 255, 255);
+}
+
+body.dark textarea {
+    background-color:lightgrey;
+    color:black;
+}
+
+body.dark .note {
+    background-color: #222;
+    color: white;
+}
+
+h1{
+    color: #333;
+}
+
+.container{
+    width: 400px;
+    margin: auto;
+}
+
+textarea{
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+}
+
+button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: silver;
+    color: black;
+    border-radius:10px;
+    cursor: pointer;
+}
+
+.note{
+    background: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.delete{
+    background: rgb(255, 145, 145);
+    color: white;
+    border: none;
+    padding: 5px;
+    margin-top: 5px;
+}

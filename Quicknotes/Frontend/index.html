@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuickNotes Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+    <textarea id="noteInput" placeholder="Write your note here..."></textarea>
+    <button onclick="addNote()">Add Note</button>
+
+    <div id="notesContainer"></div>
+</div>
+
+<script src="script.js"></script>
+<svg id="toggleIcon" onclick="toggleMode()" 
+     xmlns="http://www.w3.org/2000/svg"
+     width="40" height="40" fill="currentColor"
+     viewBox="0 0 16 16"
+     style="cursor:pointer; position:absolute; top:20px; right:20px;">
+     
+    <path id="iconPath" 
+    d="M5 3a5 5 0 0 0 0 10h6a5 5 0 0 0 0-10zm6 9a4 4 0 1 1 0-8 4 4 0 0 1 0 8"/>
+</svg>
+</body>
+</html>
